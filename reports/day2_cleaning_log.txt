@@ -1,0 +1,16 @@
+nav_history: 46000 -> 64320 rows | forward-filled days: 18320
+transactions: dropped 0 unknown types, 0 bad dates, 0 amounts <= 0
+transactions kyc_status values: {'Verified': 30146, 'Pending': 2632}
+transactions: 32778 -> 32778 rows
+scheme_performance: 40 rows, flagged 0
+flagged rows:
+Empty DataFrame
+Columns: [amfi_code, scheme_name, expense_ratio_pct, anomaly_flag]
+Index: []
+01_fund_master: 40 rows saved
+03_aum_by_fund_house: 90 rows saved
+04_monthly_sip_inflows: 48 rows saved
+05_category_inflows: 144 rows saved
+06_industry_folio_count: 21 rows saved
+09_portfolio_holdings: 322 rows saved
+10_benchmark_indices: 8050 rows saved
